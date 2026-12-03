@@ -437,3 +437,47 @@ main section + section {
 .cart-total strong { color: #e11d48; font-size: 24px; }
 
 .empty { text-align: center; color: var(--text-muted); margin-top: 40px; }
+
+/* ---------- Lab 4 ---------- */
+.detail {
+  display: flex;
+  gap: 40px;
+  margin-top: 40px;
+}
+.detail-info { flex: 1; }
+.nav a.active { color: var(--primary); font-weight: bold; }
+
+@media (max-width: 768px) {
+  .detail { flex-direction: column; }
+}
+
+/* Fix lỗi checkbox bị kéo dài */
+.search-bar input[type="text"] {
+  flex: 1; /* Chỉ ô text mới được phép kéo dài */
+  min-width: 250px;
+}
+
+.search-bar input[type="checkbox"] {
+  width: 16px !important;
+  height: 16px !important;
+  flex: none !important; /* Cấm kéo dãn */
+  margin: 0 !important;
+  padding: 0 !important;
+  accent-color: var(--primary);
+  cursor: pointer;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #475569;
+  background-color: #f8fafc;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  white-space: nowrap;
+  cursor: pointer;
+  flex: none !important; 
+}
