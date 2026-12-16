@@ -7,6 +7,7 @@ export type Product = {
   category: string;
   stock: number;
   description?: string;
+  categoryId?: number;
 };
 
 export const products: Product[] = [

@@ -504,7 +504,7 @@ main section + section {
   margin-bottom: 16px;
   letter-spacing: -1px;
   background: linear-gradient(to right, #60a5fa, #a78bfa);
-  -webkit-background-clip: text;
+  
   -webkit-text-fill-color: transparent;
 }
 
@@ -643,3 +643,6 @@ main section + section {
   .about-content { padding: 24px; margin-top: 20px; }
   .stat-number { font-size: 32px; }
 }
+
+.pagination button { padding: 8px 16px; border-radius: 8px; border: 1px solid #cbd5e1; background: white; cursor: pointer; }
+.pagination button:disabled { opacity: 0.5; cursor: not-allowed; }

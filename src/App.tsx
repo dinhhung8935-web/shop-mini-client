@@ -7,6 +7,10 @@ import AboutPage from "./pages/AboutPage";
 import NotFoundPage from "./pages/NotFoundPage";
 import "./App.css";
 import CategoryPage from "./pages/CategoryPage";
+import CheckoutPage from "./pages/CheckoutPage";
+import OrderSuccessPage from "./pages/OrderSuccessPage";
+
+
 
 function App() {
   
@@ -20,6 +24,8 @@ function App() {
         <Route path="about" element={<AboutPage />} />
         <Route path="*" element={<NotFoundPage />} />
         <Route path="category/:name" element={<CategoryPage />} />
+        <Route path="checkout" element={<CheckoutPage />} />
+        <Route path="orders/:id" element={<OrderSuccessPage />} />
       </Route>
     </Routes>
   );
