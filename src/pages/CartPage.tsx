@@ -154,17 +154,16 @@ export default function CartPage() {
             Tổng cộng: <strong style={{ color: '#e11d48', fontSize: '24px' }}>{formatPrice(total)}</strong>
           </p>
           
-          <button 
+          <Link 
+            to="/checkout" 
             className="btn" 
-            onClick={handleCheckout} 
-            disabled={loading}
-            style={{ width: '100%', padding: '14px', fontSize: '16px' }}
+            style={{ marginLeft: '20px', padding: '12px 30px', textDecoration: 'none', display: 'inline-block' }}
           >
-            {loading ? "Đang xử lý..." : "Xác nhận Đặt hàng"}
-          </button>
+            Đặt hàng
+          </Link>
         </div>
 
       </div>
     </div>
   );
-}
+}  
